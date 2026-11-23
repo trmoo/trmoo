@@ -7,7 +7,6 @@ const bool CHANGE = true; // Change is the only constant
 > 교실과 사회, 기술과 사람을 잇는 — 끊임없이 변화하고 성장해 나가는 정보 교사입니다.
 
 <p align="left">
-  <a href="https://blog.naver.com/trmoo" target="_blank"><img src="https://img.shields.io/badge/Blog-빛이%20가득한%20하루-03C75A?style=flat-square&logo=naver&logoColor=white" alt="네이버 블로그" /></a>
   <a href="https://trmoo.github.io/comedu_portal/" target="_blank"><img src="https://img.shields.io/badge/Portal-정보%20수업%20도구함-1F6FEB?style=flat-square&logo=githubpages&logoColor=white" alt="정보 수업 도구함" /></a>
 </p>
 
