@@ -32,6 +32,14 @@ const bool CHANGE = true; // Change is the only constant
 
 📝 제출형 활동지는 학생 답이 선생님의 구글 시트에 쌓이는 앱스 스크립트 웹앱입니다. 위 링크는 **아무것도 저장되지 않는 체험판**이고, 수업에 쓰시려면 [도구함](https://trmoo.github.io/comedu_portal/)에서 **교사용 사본**을 만들어 쓰시면 됩니다.
 
+### 🛠️ 바이브코딩 스킬 — [클로드 코드(Claude Code)](https://claude.com/claude-code)
+
+수업 도구를 만들며 부딪힌 문제를 클로드 코드가 같은 순서로 풀어 주도록 정리한 **스킬**입니다. 내 컴퓨터의 스킬 폴더에 넣어 쓰시면 됩니다.
+
+| 스킬 | 하는 일 |
+|---|---|
+| [apps-script-github-front](https://github.com/trmoo/apps-script-github-front) <sub>[English](https://github.com/trmoo/apps-script-github-front/blob/main/README.en.md)</sub> | 구글 계정이 여러 개 로그인된 폰에서 앱스 스크립트 웹앱 주소가 `/u/4/` 로 바뀌며 안 열리는 문제를, 같은 화면을 깃허브 Pages 에 띄워 풉니다 |
+
 ### 🏅 자격 · 수상 · 표창
 - 경기도교육청 교사 석사학위과정 지원 대상자 선발 (2026)
 - AICE Associate 공인자격 (2026)
