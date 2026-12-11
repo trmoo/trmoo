@@ -12,7 +12,7 @@ const bool CHANGE = true; // Change is the only constant
 
 - 📌 고등학교 정보·컴퓨터 교사 | AI 중점학교 대표교사 (2026)
 - 📌 YBM 데이터 과학 평가자료 집필 · 정보 교과서 검토위원 | 길벗 「IT 용어 상식사전」 (2025)
-- 📌 AICE Associate · 빅데이터분석기사(필기) · ADsP · 정보처리기사
+- 📌 AICE Associate · 빅데이터분석기사 · ADsP · 정보처리기사
 - 📌 2025 디지털 교육 활성화 유공 교육감 표창
 
 ### 🧰 수업용 웹앱 — [영역으로 찾는 정보 수업 도구함](https://trmoo.github.io/comedu_portal/)
