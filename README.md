@@ -1,5 +1,7 @@
 ## 티쳐무 (trmoo) 👋
 
+**한국어** · [English](https://github.com/trmoo/trmoo/blob/main/README.en.md)
+
 ```cpp
 const bool CHANGE = true; // Change is the only constant
 ```
