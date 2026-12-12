@@ -41,10 +41,11 @@ const bool CHANGE = true; // Change is the only constant
 | [apps-script-github-front](https://github.com/trmoo/apps-script-github-front) <sub>[English](https://github.com/trmoo/apps-script-github-front/blob/main/README.en.md)</sub> | 구글 계정이 여러 개 로그인된 폰에서 앱스 스크립트 웹앱 주소가 `/u/4/` 로 바뀌며 안 열리는 문제를, 같은 화면을 깃허브 Pages 에 띄워 풉니다 |
 
 ### 🏅 자격 · 수상 · 표창
+- 교육활동 유공 교육장 표창 (2026)
 - 경기도교육청 교사 석사학위과정 지원 대상자 선발 (2026)
 - AICE Associate 공인자격 (2026)
 - 디지털 교육 활성화 유공 교육감 표창 (2025)
-- 대학수학능력시험 운영 지원 유공 교육장 표창 (2025)
+- 교육활동 유공 교육장 표창 (2025)
 - 빅데이터분석기사 필기 합격 · ADsP(데이터분석준전문가) (2025)
 - 정보컴퓨터 1급 정교사 (2024)
 - 자연과학대학 전체 수석 졸업 (2020)
